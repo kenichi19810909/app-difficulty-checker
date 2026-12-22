@@ -12,5 +12,5 @@ cd web && npm i && npm run dev
 # Backend
 cd ../api && npm i
 # PowerShell で
-$env:GEMINI_API_KEY = "AIzaSyDfBbvuMCmt7qnBk7rZQMz4QDn36NeZJN8"
+$env:GEMINI_API_KEY = "YOUR_API_KEY"
 npm run dev

@@ -1,0 +1,19 @@
+# 部品（npm install で復元できる）
+node_modules/
+
+# ビルドの出力
+dist/
+build/
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+!.env.example.txt
+
+# ログ・一時ファイル
+*.log
+.DS_Store
+
+# 手元の控え
+*_backup_before_*
